@@ -6,7 +6,7 @@ plugins {
 	id("org.springframework.boot") version "4.2.1"
 	id("io.spring.dependency-management") version "1.1.7"
 	id("org.ec4j.editorconfig") version "0.1.0"
-	id ("com.github.ben-manes.versions") version "0.54.0"
+	id ("io.github.ben-manes.versions") version "0.67.0"
 }
 
 group = "com.glinboy.demo"
@@ -24,8 +24,8 @@ repositories {
 
 val locatorVersion = "0.52"
 val bootstrapVersion = "5.3.8"
-val fontawesomeVersion = "7.2.0"
-val jQueryVersion = "4.0.0"
+val fontawesomeVersion = "7.3.0"
+val jQueryVersion = "4.1.0"
 
 dependencies {
 	implementation("org.springframework.boot:spring-boot-starter-thymeleaf")
